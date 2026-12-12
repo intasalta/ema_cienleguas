@@ -950,12 +950,12 @@
     "temp_min": 21.3,
     "hora_min": "07:30",
     "hum_media": 93.3,
-    "hum_max": 93.7,
+    "hum_max": 93.9,
     "hum_min": 92.6,
     "presion_med": 1006.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 58,
+    "rad_solar_max": 128,
     "et_mm": 0.03,
     "viento_med": 3.4,
     "rafaga_max": 11.3,
@@ -963,6 +963,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.2,
-    "registros": 33
+    "registros": 34
   }
 ]
