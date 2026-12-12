@@ -951,18 +951,18 @@
     "hora_min": "07:30",
     "hum_media": 93.1,
     "hum_max": 94.1,
-    "hum_min": 91.3,
-    "presion_med": 1006.2,
+    "hum_min": 91.2,
+    "presion_med": 1006.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 663,
-    "et_mm": 1.57,
+    "et_mm": 1.73,
     "viento_med": 3.5,
     "rafaga_max": 14.5,
     "hora_rafaga": "08:30",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 3.8,
-    "registros": 72
+    "grados_frio": 3.9,
+    "registros": 73
   }
 ]
