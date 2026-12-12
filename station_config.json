@@ -1,0 +1,16 @@
+{
+  "folder": "cien_leguas",
+  "station_id": 157631,
+  "station_uuid": "2cf39f56-db15-42ec-bb53-0adbadcaed20",
+  "name": "Cien Leguas",
+  "short_name": "GL07 Cien Leguas",
+  "city": "Anta",
+  "province": "Salta",
+  "location_label": "Cien Leguas, Anta, Salta",
+  "latitude": -25.02847,
+  "longitude": -63.107464,
+  "elevation_m": 256,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/2cf39f56-db15-42ec-bb53-0adbadcaed20"
+}
