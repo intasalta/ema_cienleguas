@@ -971,11 +971,11 @@
     "temp_max": 25.7,
     "hora_max": "00:15",
     "temp_min": 25.2,
-    "hora_min": "02:15",
+    "hora_min": "03:15",
     "hum_media": 92.7,
     "hum_max": 93.1,
     "hum_min": 92.0,
-    "presion_med": 1002.9,
+    "presion_med": 1002.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -985,7 +985,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 1.0,
-    "registros": 13
+    "grados_frio": 1.1,
+    "registros": 14
   }
 ]
