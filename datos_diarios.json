@@ -967,7 +967,7 @@
   },
   {
     "fecha": "2026-12-13",
-    "temp_media": 29.6,
+    "temp_media": 29.5,
     "temp_max": 37.4,
     "hora_max": "18:00",
     "temp_min": 25.2,
@@ -975,7 +975,7 @@
     "hum_media": 80.8,
     "hum_max": 93.8,
     "hum_min": 52.6,
-    "presion_med": 1000.8,
+    "presion_med": 1000.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1287,
@@ -986,6 +986,6 @@
     "dir_dom": "NNE",
     "grados_calor": 0.0,
     "grados_frio": 10.8,
-    "registros": 91
+    "registros": 92
   }
 ]
