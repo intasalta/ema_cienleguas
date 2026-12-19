@@ -1110,7 +1110,7 @@
     "hora_max": "00:00",
     "temp_min": 21.1,
     "hora_min": "08:30",
-    "hum_media": 82.8,
+    "hum_media": 82.9,
     "hum_max": 89.8,
     "hum_min": 67.9,
     "presion_med": 1009.0,
@@ -1124,6 +1124,6 @@
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 3.3,
-    "registros": 60
+    "registros": 61
   }
 ]
