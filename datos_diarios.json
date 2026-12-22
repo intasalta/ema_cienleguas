@@ -1179,20 +1179,20 @@
     "hora_max": "00:15",
     "temp_min": 30.2,
     "hora_min": "07:00",
-    "hum_media": 55.8,
+    "hum_media": 55.9,
     "hum_max": 62.4,
     "hum_min": 50.6,
     "presion_med": 1002.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 49,
+    "rad_solar_max": 91,
     "et_mm": 0.46,
-    "viento_med": 12.2,
+    "viento_med": 12.1,
     "rafaga_max": 30.6,
     "hora_rafaga": "04:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 4.8,
-    "registros": 31
+    "grados_frio": 5.0,
+    "registros": 32
   }
 ]
