@@ -1254,14 +1254,14 @@
     "presion_med": 1003.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 311,
-    "et_mm": 0.69,
-    "viento_med": 5.2,
+    "rad_solar_max": 345,
+    "et_mm": 0.94,
+    "viento_med": 5.5,
     "rafaga_max": 29.0,
     "hora_rafaga": "01:15",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 5.9,
-    "registros": 37
+    "grados_frio": 6.1,
+    "registros": 38
   }
 ]
