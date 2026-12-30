@@ -1366,7 +1366,7 @@
     "hum_media": 68.1,
     "hum_max": 90.8,
     "hum_min": 39.7,
-    "presion_med": 1006.3,
+    "presion_med": 1006.5,
     "lluvia_mm": 2.3,
     "lluvia_max_intensidad": 7.6,
     "rad_solar_max": 1336,
@@ -1377,6 +1377,6 @@
     "dir_dom": "SE",
     "grados_calor": 0.0,
     "grados_frio": 9.3,
-    "registros": 84
+    "registros": 85
   }
 ]
