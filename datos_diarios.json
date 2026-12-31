@@ -1366,17 +1366,17 @@
     "hum_media": 68.2,
     "hum_max": 90.8,
     "hum_min": 39.7,
-    "presion_med": 1007.2,
+    "presion_med": 1007.3,
     "lluvia_mm": 2.3,
     "lluvia_max_intensidad": 7.6,
     "rad_solar_max": 1336,
     "et_mm": 6.05,
-    "viento_med": 10.3,
+    "viento_med": 10.2,
     "rafaga_max": 59.5,
     "hora_rafaga": "12:45",
     "dir_dom": "SE",
     "grados_calor": 0.0,
-    "grados_frio": 9.7,
-    "registros": 91
+    "grados_frio": 9.8,
+    "registros": 92
   }
 ]
