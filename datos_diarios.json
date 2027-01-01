@@ -1404,13 +1404,13 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 21.6,
+    "temp_media": 21.5,
     "temp_max": 24.3,
     "hora_max": "00:00",
-    "temp_min": 19.7,
-    "hora_min": "06:00",
-    "hum_media": 80.8,
-    "hum_max": 89.7,
+    "temp_min": 19.6,
+    "hora_min": "06:15",
+    "hum_media": 81.2,
+    "hum_max": 90.5,
     "hum_min": 67.3,
     "presion_med": 1017.1,
     "lluvia_mm": 0.0,
@@ -1423,6 +1423,6 @@
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 1.0,
-    "registros": 26
+    "registros": 27
   }
 ]
