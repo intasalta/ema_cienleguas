@@ -1381,7 +1381,7 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 26.3,
+    "temp_media": 26.2,
     "temp_max": 33.3,
     "hora_max": "17:00",
     "temp_min": 20.7,
@@ -1394,12 +1394,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1294,
     "et_mm": 6.12,
-    "viento_med": 5.4,
+    "viento_med": 5.3,
     "rafaga_max": 22.5,
     "hora_rafaga": "10:30",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 7.9,
-    "registros": 95
+    "grados_frio": 8.0,
+    "registros": 96
   }
 ]
